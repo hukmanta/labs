@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  creationTimestamp: null
+  labels:
+    app: product-svc
+  name: product-svc
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: product-svc
+  strategy: {}
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        app: product-svc
+    spec:
+      containers:
+      - image: 10.159.10.2:5000/hukman/productsvc:1.1
+        name: product-svc
+        resources: 
+           requests:
+             cpu: 100m
+           limits:
+             cpu: 200m
+status: {}

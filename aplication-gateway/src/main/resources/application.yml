@@ -1,0 +1,30 @@
+spring:
+  jmx:
+    enabled: false
+  application:
+    name: aplication-gateway
+  cloud:
+    discovery:
+      enabled: true
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: product-service
+              uri: lb://product-service
+              predicates:
+              #- Path=/
+              - Path=/api/product/**
+              - Method=GET, POST
+          discovery:
+            locator:
+              enabled: true
+server:
+  port: 9000
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+    register-with-eureka: true
+    fetch-registery: true  

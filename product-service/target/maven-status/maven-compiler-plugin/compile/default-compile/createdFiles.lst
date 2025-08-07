@@ -1,0 +1,10 @@
+com/inixindo/product_service/model/Product$ProductBuilder.class
+com/inixindo/product_service/dto/ProductRequestDTO.class
+com/inixindo/product_service/model/Product.class
+com/inixindo/product_service/ProductServiceApplication.class
+com/inixindo/product_service/dto/ProductResponseDto$ProductResponseDtoBuilder.class
+com/inixindo/product_service/repository/ProductRepository.class
+com/inixindo/product_service/controller/DefaultController.class
+com/inixindo/product_service/dto/ProductResponseDto.class
+com/inixindo/product_service/service/ProductService.class
+com/inixindo/product_service/controller/ProductController.class

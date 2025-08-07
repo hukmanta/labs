@@ -1,0 +1,8 @@
+/home/inixindo/lab/product-service/product-service/src/main/java/com/inixindo/product_service/ProductServiceApplication.java
+/home/inixindo/lab/product-service/product-service/src/main/java/com/inixindo/product_service/controller/DefaultController.java
+/home/inixindo/lab/product-service/product-service/src/main/java/com/inixindo/product_service/controller/ProductController.java
+/home/inixindo/lab/product-service/product-service/src/main/java/com/inixindo/product_service/dto/ProductRequestDTO.java
+/home/inixindo/lab/product-service/product-service/src/main/java/com/inixindo/product_service/dto/ProductResponseDto.java
+/home/inixindo/lab/product-service/product-service/src/main/java/com/inixindo/product_service/model/Product.java
+/home/inixindo/lab/product-service/product-service/src/main/java/com/inixindo/product_service/repository/ProductRepository.java
+/home/inixindo/lab/product-service/product-service/src/main/java/com/inixindo/product_service/service/ProductService.java
